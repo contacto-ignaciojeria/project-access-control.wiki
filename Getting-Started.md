@@ -1,1 +1,1 @@
-![Alt](http://jgraph.github.io/drawio-github/edit-diagram.html?repo=drawio-github&path=diagram.png)
+![Alt](https://raw.githubusercontent.com/wiki/jgraph/drawio/images/schema.svg)
