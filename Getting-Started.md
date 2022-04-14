@@ -1,1 +1,1 @@
-![Alt](https://github.com/contacto-ignaciojeria/project-access-control/blob/main/Getting%20Started%20UI%20Diagram.drawio.svg)
+![Alt](https://github.com/contacto-ignaciojeria/project-access-control/blob/main/Getting%20Started%20UI%20Diagram2.drawio.svg)
