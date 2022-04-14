@@ -1,1 +1,1 @@
-![Alt](images/http://jgraph.github.io/drawio-github/edit-diagram.html?repo=drawio-github&path=diagram.png)
+![Alt](http://jgraph.github.io/drawio-github/edit-diagram.html?repo=drawio-github&path=diagram.png)
