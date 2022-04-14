@@ -1,1 +1,1 @@
-![Alt](https://raw.githubusercontent.com/wiki/jgraph/drawio/images/schema.svg)
+![Alt](https://app.diagrams.net/?#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png)
