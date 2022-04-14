@@ -1,1 +1,1 @@
-![Alt](https://viewer.diagrams.net/?target=blank&highlight=0000FF&nav=1&title=Getting%20Started%20UI%20Diagram#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fcontacto-ignaciojeria%2Fproject-access-control%2Fmain%2FGetting%2520Started%2520UI%2520Diagram)
+![Alt](https://app.diagrams.net/?lightbox=1#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png)
